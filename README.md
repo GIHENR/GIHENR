@@ -1,67 +1,155 @@
-# 👋 Hi, I'm Gihen Rathnayake
+ ## Hi there 👋 I'm Gihen Rathnayake
 
-## 🎓 Software Engineering Student
+## 🎓 Software Engineering Student | Full-Stack Developer
 
-I am a passionate software engineering student from Sri Lanka who enjoys building modern desktop, web, and mobile applications.
+I'm a passionate Software Engineering student from **Sri Lanka** with a strong interest in building modern desktop, web, and mobile applications.
+
+I enjoy transforming ideas into practical software solutions while continuously improving my skills in software development, clean architecture, and modern technologies.
 
 ---
 
-## 💻 Tech Stack
+# 🚀 About Me
+
+- 🎓 Undergraduate Software Engineering Student
+- 💻 Passionate Full-Stack Developer
+- 🌱 Currently learning Clean Architecture & Cloud Computing
+- 🚀 Love building real-world software projects
+- 🎯 Goal: Become a Professional Software Engineer
+
+---
+
+# 💻 Tech Stack
+
+### Languages
 
 - C#
-- ASP.NET Core
-- SQL Server
-- Entity Framework
-- Flutter
+- JavaScript
 - HTML5
 - CSS3
-- JavaScript
+- SQL
+
+### Frameworks
+
+- ASP.NET Core MVC
+- ASP.NET Core Web API
+- Entity Framework Core
+- Flutter
 - Bootstrap
-- Git & GitHub
+
+### Database
+
+- SQL Server
+
+### Tools
+
+- Visual Studio
+- VS Code
+- Git
+- GitHub
+- Postman
 
 ---
 
-## 🚀 Featured Projects
+# 🚀 Featured Projects
 
-### 🤖 AI Chat Application
-- ASP.NET Core Web API
-- Flutter Mobile App
-- AI Integration
+## 🤖 AI Chat Application
+
+An intelligent AI-powered chat application built with ASP.NET Core Web API and Flutter.
+
+### Features
+
+- AI Chat
 - REST API
+- Flutter Mobile App
+- Modern UI
+- Secure Backend
 
-### 🏢 Cinnova Management System
+---
+
+## 🏢 Cinnova Management System
+
+A complete management system developed for cinnamon production businesses.
+
+### Modules
+
 - Inventory Management
 - Sales & Billing
-- SQL Server Database
-- Windows Forms
-
-### 🛒 Product Management System
-- ASP.NET Core MVC
-- CRUD Operations
-- Entity Framework
-
-### ⚡ Utility Management System
-- User Authentication
-- Dashboard
+- Farmers Management
 - Reports
+- SQL Server Database
 
 ---
 
-## 🌱 Currently Learning
+## 🛒 Product Management System
+
+A web application developed using ASP.NET Core MVC.
+
+### Features
+
+- CRUD Operations
+- User Authentication
+- Entity Framework Core
+- SQL Server
+- Responsive Design
+
+---
+
+## ⚡ Utility Management System
+
+Desktop application developed using C#.
+
+### Features
+
+- User Login
+- Dashboard
+- Report Generation
+- Database Integration
+
+---
+
+# 🌱 Currently Learning
 
 - Clean Architecture
 - REST API Development
 - Flutter
 - Cloud Computing
 - Software Design Patterns
+- Microservices
 
 ---
 
-## 📫 Connect With Me
+# 📈 GitHub Goals
 
-- GitHub: https://github.com/GIHENR
-- LinkedIn: www.linkedin.com/in/gihen-rathnayake
+✔ Build high-quality software projects
+
+✔ Write clean and maintainable code
+
+✔ Learn modern software architecture
+
+✔ Contribute to Open Source
+
+✔ Become a Full-Stack Software Engineer
 
 ---
 
-⭐ Thank you for visiting my profile!
+# 📫 Connect With Me
+
+💼 LinkedIn
+
+www.linkedin.com/in/gihen-rathnayake
+
+💻 GitHub
+
+https://github.com/GIHENR
+
+📧 Email
+
+gihenrathnayake1129@gmail.com
+
+---
+
+# ⭐ Thanks for visiting my GitHub Profile!
+
+If you like my work, feel free to ⭐ my repositories and connect with me.
+
+Happy Coding! 🚀
