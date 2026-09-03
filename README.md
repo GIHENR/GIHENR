@@ -19,7 +19,9 @@ I enjoy transforming ideas into practical software solutions while continuously 
 ---
 
 # 💻 Tech Stack
-
+### 🌐 Live Portfolio & Projects
+Check out my interactive portfolio, live ASP.NET Core & Spring Boot projects, and resume:  
+👉 **[portfolio-project-kappa-lilac.vercel.app](https://portfolio-project-kappa-lilac.vercel.app)**
 ### Languages
 
 - C#
