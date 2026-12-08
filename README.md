@@ -127,29 +127,21 @@ An AI-powered, location-based roadside assistance and vehicle recovery system de
 
 ---
 
-## 📊 GitHub Analytics
+
+## 📊 GitHub Activity
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=GIHENR&show_icons=true&theme=tokyonight&hide_border=true" />
+<img src="https://streak-stats.demolab.com?user=GIHENR&theme=tokyonight&hide_border=true" alt="GitHub Streak" width="80%" />
 
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=GIHENR&layout=compact&theme=tokyonight&hide_border=true" />
+<br><br>
 
-<img width="70%" src="https://streak-stats.demolab.com?user=GIHENR&theme=tokyonight&hide_border=true" />
+[![GitHub Activity](https://img.shields.io/badge/View_My_GitHub_Activity-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/GIHENR#contribution-calendar)
 
 </div>
 
 ---
 
-## 📈 Contribution Activity
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=GIHENR&theme=tokyo-night&hide_border=true" width="100%" />
-
-</div>
-
----
 
 ## 🌐 Portfolio
 
